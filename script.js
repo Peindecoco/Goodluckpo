@@ -35,9 +35,9 @@ const encouragements = [
   "Your pace is still progress. Keep going at your own rhythm.",
   "You deserve to make time for the things that make you happy.",
   "Even the little steps deserve to be celebrated.",
-  "You don't need to be perfect to make the people who care about you proud.",
-  "Keep being curious. Keep creating. Keep being you.",
-  "Whatever you decide to pursue, I'll be cheering you on."
+  "I'll always be proud of you no matter what.",
+  "Keep being Vie because you are the Vie we all love.",
+  "Whatever you decide to pursue, I'll be here lang cheering you on."
 ];
 let lastEncouragement = -1;
 document.querySelector("#anotherReminder").addEventListener("click", () => {
